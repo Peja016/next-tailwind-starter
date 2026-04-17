@@ -4,3 +4,6 @@ export { Button } from "./Button";
 export { Heading } from "./Heading";
 export { Link } from "./Link";
 export { Input } from "./Input";
+export { Text } from "./Text";
+export { Header } from "./Header";
+export { Footer } from "./Footer";
