@@ -11,7 +11,7 @@ export function Header({ className = "" }: HeaderProps) {
     <header className={`border-b border-slate-200 bg-white ${className}`}>
       <Flex className="mx-auto w-full max-w-5xl items-center justify-between px-6 py-4">
         <Heading as="h1" className="text-xl">
-          My Portfolio
+          Next Tailwind Starter
         </Heading>
         <Flex className="gap-6">
           <Link
