@@ -1,9 +1,10 @@
 import React from "react";
 
 interface TextProps extends React.HTMLAttributes<HTMLParagraphElement> {
-  children: React.ReactNode;
-  size?: "sm" | "base" | "lg";
-  color?: "default" | "secondary" | "muted";
+  readonly children: React.ReactNode;
+  readonly size?: "sm" | "base" | "lg";
+  readonly color?: "default" | "secondary" | "muted";
+  readonly className?: string;
 }
 
 export function Text({

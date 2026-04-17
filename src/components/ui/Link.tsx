@@ -6,10 +6,10 @@ type LinkProps = Omit<
   AnchorHTMLAttributes<HTMLAnchorElement>,
   "href" | "className" | "children"
 > & {
-  href: string;
-  children: ReactNode;
-  className?: string;
-  newTab?: boolean;
+  readonly href: string;
+  readonly children: ReactNode;
+  readonly className?: string;
+  readonly newTab?: boolean;
 };
 
 function isExternalHref(href: string) {

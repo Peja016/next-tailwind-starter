@@ -3,7 +3,7 @@ import { Flex } from "./Flex";
 import { Heading } from "./Heading";
 
 interface HeaderProps {
-  className?: string;
+  readonly className?: string;
 }
 
 export function Header({ className = "" }: HeaderProps) {

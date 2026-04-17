@@ -4,7 +4,7 @@ import { twMerge } from "tailwind-merge";
 type HeadingTag = "h1" | "h2" | "h3" | "h4" | "h5" | "h6";
 
 type HeadingProps = HTMLAttributes<HTMLHeadingElement> & {
-  as?: HeadingTag;
+  readonly as?: HeadingTag;
 };
 
 const sizeClasses: Record<HeadingTag, string> = {

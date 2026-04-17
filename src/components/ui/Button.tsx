@@ -4,7 +4,7 @@ import { twMerge } from "tailwind-merge";
 type ButtonVariant = "primary" | "secondary" | "ghost";
 
 type ButtonProps = ButtonHTMLAttributes<HTMLButtonElement> & {
-  variant?: ButtonVariant;
+  readonly variant?: ButtonVariant;
 };
 
 const variantClasses: Record<ButtonVariant, string> = {
